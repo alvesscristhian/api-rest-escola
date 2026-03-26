@@ -1,4 +1,4 @@
-// Migrações: Servem para gerenciar e versionar a estrutura do banco de dados
+// Migrações: Servem para gerenciar e versionar a estrutura do banco de dados!
 module.exports = {
   async up(queryInterface, Sequelize) {
     await queryInterface.createTable('alunos', { // Cria a tabela alunos no banco de dados
